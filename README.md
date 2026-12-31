@@ -1,10 +1,7 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-mobile-dark-still.svg">
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/banner-mobile-light-still.svg">
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/banner-dark-still.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-light-still.svg">
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/banner-mobile-light.svg">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/banner-mobile-dark-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-dark-still.svg">
+  <source media="(max-width: 600px)" srcset="assets/banner-mobile-dark.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <img src="assets/banner-light.svg" width="100%" alt="Manikanta Sriram. React and TypeScript frontends, Python and FastAPI backends. Open to work, immediate joiner.">
 </picture>

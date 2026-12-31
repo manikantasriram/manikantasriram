@@ -1,86 +1,65 @@
-# Hi, I'm Manikanta Sriram 👋
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-mobile-dark-still.svg">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/banner-mobile-light-still.svg">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/banner-dark-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-light-still.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/banner-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Manikanta Sriram. React and TypeScript frontends, Python and FastAPI backends. Open to work, immediate joiner.">
+</picture>
 
-### Full Stack Developer · React · TypeScript · Next.js · FastAPI · PostgreSQL
+I build web apps from the interface down to the database. I spent three years at Cendyn shipping UI for global hotel brands, and I now design and ship my own products end to end.
 
-I build fast, accessible web interfaces, and now the APIs behind them.
+**Open to Frontend and Full Stack roles** in Hyderabad or remote, and open to relocation.
 
-For 3+ years at **Cendyn** I built UI and email templates for global hotel brands, where a layout that breaks in Outlook isn't an option. That's where I learned to care about cross-client rendering, accessibility and performance.
+[Portfolio](https://manikantasriram.vercel.app) · [LinkedIn](https://www.linkedin.com/in/manekanttasriram/) · [Email](mailto:manikantasriram98@gmail.com)
 
-- ✅ Delivered **20+ UI and email template projects a month**, owned from requirement intake to release
-- ⚡ Built React and TypeScript components plus a reusable HTML and SASS library that cut new-template time by an **estimated 25%**
-- 🔗 Integrated **300+ CRM rate and room-type codes** with conditional logic, JSON payloads and third-party APIs
-- 🌱 Now building full stack: React and TypeScript on the front, FastAPI and PostgreSQL behind it
+## Selected work
 
-📍 Hyderabad, India · 🤝 **Open to Frontend and Full Stack Developer roles** (Hyderabad or remote) · Immediate joiner
+### [Strider](https://github.com/manikantasriram/strider)
 
-<p align="left">
-  <a href="https://manikantasriram.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-manikantasriram.vercel.app-2F5BFF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/manekanttasriram/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:manikantasriram98@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://medium.com/@manikantasriram">
-    <img src="https://img.shields.io/badge/Medium-Articles-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" />
-  </a>
-</p>
+A scrolling window manager for Windows 10 and 11. Your windows sit on one continuous strip, and you move between them from the keyboard.
 
----
+**The hard part:** arranging other people's apps without modifying them. A Rust engine works out geometry and focus separately from the Win32 calls that move windows, so the layout logic can be tested on its own.
 
-## 🚀 Featured work
+`Rust` `Win32` `Tauri` `React` `TypeScript` · [Try the demo](https://striderwm.vercel.app/#demo) · [Engineering notes](https://striderwm.vercel.app/engineering/)
 
-| Project | What it is | Stack |
-|---|---|---|
-| [**portfolio-nextjs**](https://github.com/manikantasriram/portfolio-nextjs) · [live](https://manikantasriram.vercel.app) | My portfolio: a static Next.js site with a Git-style experience timeline, a command palette, dark/light themes and lazy-loaded scroll animation. Lighthouse 100 on desktop | Next.js · TypeScript · Tailwind CSS · GSAP · Vercel |
-| [**moviecards**](https://github.com/manikantasriram/moviecards) · [live](https://moviecards-blond.vercel.app) | A responsive movie card grid built from a reusable, props-driven card component | React · Material UI |
-| [**profileCard**](https://github.com/manikantasriram/profileCard) | A personal profile page split into header, card, container and footer components | React · Vite · Material UI |
-| [**manikanta_resume**](https://github.com/manikantasriram/manikanta_resume) | A responsive single-page resume | HTML · CSS |
+<a href="https://striderwm.vercel.app"><img src="https://raw.githubusercontent.com/manikantasriram/strider/main/site/public/media/home.webp" width="100%" alt="Strider's Home screen, showing Quick Pair and saved window layouts"></a>
 
----
+### [NexusFlow](https://github.com/manikantasriram/nexusflow)
 
-## 🛠️ Tech stack
+A project and document workspace for teams, with roles, a Kanban board and uploads that turn into tasks.
 
-**Frontend**
+**The hard part:** keeping each organization's data private. Every query is scoped to one organization, and tests prove that an outsider gets a 404 on every read and write. 89 automated tests run in CI, with the API suite on real PostgreSQL and Redis.
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,sass,redux" alt="React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Sass and Redux" />
-</p>
+`React` `TypeScript` `TanStack Query` `FastAPI` `PostgreSQL` `Redis` · [Live demo](https://nexusflow-manikanta.vercel.app)
 
-**Backend and data**
+### [Hotel Rate & Booking Manager](https://github.com/manikantasriram/hotel-booking-manager)
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,docker" alt="Python, FastAPI, PostgreSQL and Docker" />
-</p>
+Rooms, rates and bookings for a small hotel group, with admin and staff roles.
 
-**Testing, tools and design**
+**The hard part:** two people booking the last room at the same moment. The API locks the room type's row, so the second request waits, sees the first booking and gets "sold out" instead of a double booking.
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=jest,git,github,vscode,azure,vercel,figma" alt="Jest, Git, GitHub, VS Code, Azure, Vercel and Figma" />
-</p>
+`React` `TypeScript` `TanStack Query` `FastAPI` `PostgreSQL` `Docker` · [Live demo](https://hotel-booking-manager.vercel.app)
 
-Also: TanStack Query · REST APIs · Pytest · cross-client HTML email (Outlook, Gmail) · accessibility (WCAG) · Jira · Azure DevOps
+<sub>Both live demos have one-click demo accounts. Their APIs sleep when idle, so the first sign-in can take up to a minute.</sub>
 
----
+## Experience
 
-## 🎯 How I work
+**Cendyn**, hospitality CRM and marketing · Apr 2023 – Jul 2026
 
-- **Accessible by default:** semantic HTML, keyboard support and visible focus states from the start
-- **Reliable across clients:** checked across browsers and email clients, including Outlook's quirks
-- **Typed and tested:** TypeScript, Jest, React Testing Library and Pytest
-- **Owned end to end:** from requirement intake and code review to release and production support
+- Delivered 20+ UI and email template projects a month, from requirements to release
+- Built a reusable library of React, TypeScript, HTML and SASS components that cut new-template time by an estimated 25%
+- Connected 300+ CRM rate and room-type codes to dynamic templates with conditional logic and JSON payloads
+- Kept layouts consistent across browsers and email clients, including Outlook
 
----
+## Stack
 
-## 📊 GitHub stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=manikantasriram&show_icons=true&hide_border=true&rank_icon=github&theme=github_dark" alt="Manikanta's GitHub statistics" height="165" />
-  <img src="https://streak-stats.demolab.com?user=manikantasriram&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" height="165" />
-</p>
-
----
-
-**Looking for a developer who sweats the details?** Let's talk: [manikantasriram98@gmail.com](mailto:manikantasriram98@gmail.com)
+| Area | Tools |
+|---|---|
+| **Frontend** | React, TypeScript, JavaScript, TanStack Query, Tailwind CSS, SASS, HTML email |
+| **Backend** | Python, FastAPI, PostgreSQL, Redis, SQLAlchemy |
+| **Testing** | Vitest, Jest, Testing Library, Pytest |
+| **Delivery** | Docker, GitHub Actions, Azure DevOps, Vercel, Render |
+| **Design** | Figma, Adobe XD, WCAG accessibility |
